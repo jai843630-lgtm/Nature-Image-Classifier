@@ -1,4 +1,5 @@
+
 streamlit
-tenserflow
+tensorflow
 numpy
-pillow
+Pillow
